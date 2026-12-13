@@ -1,0 +1,6 @@
+packages:
+  - .
+overrides:
+  rollup: npm:@rollup/wasm-node@4.70.2
+allowBuilds:
+  esbuild: true
